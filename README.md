@@ -1,8 +1,6 @@
 # Portfolio-Clyde
 "my web3 UI/UX design projects."
 
-Portfolio-Clyde
-
 Welcome to my Web3 UI/UX design portfolio.  
 This repository showcases my design projects focused on creating intuitive, user-friendly interfaces and experiences for decentralized applications.  
 
